@@ -1,0 +1,12 @@
+metric,value,unit,notes
+instrumented_total_mass,0.204,kg,175 g Wham-O disc plus about 28 g of instrumentation; selected mass for the Lorenz comparison
+reported_flight_distance,24,m,Near-level flight distance measured to impact with tape measure; about 0.3 m accuracy
+reported_flight_duration,2.4,s,Approximate duration of the near-level flight
+estimated_launch_speed,17,m/s,Approximate inference in the paper from flight observations; not a direct launch-speed measurement
+average_ground_speed,10,m/s,24 m divided by 2.4 s
+average_airspeed,8.5,m/s,Paper's estimate after accounting for wind
+initial_spin,6.5,revolutions/s,Measured from radial accelerometer modulation; 390 rpm
+landing_spin,5.5,revolutions/s,Approximate measured value after about 2.3 s; 330 rpm
+launch_radial_acceleration_amplitude,-0.85,g,Reported early-flight radial deceleration amplitude; decays approximately as exp(-t/0.6 s)
+steady_interval_radial_acceleration_amplitude,0.055,g,Reported between 1.0 and 1.7 s
+steady_interval_axial_acceleration,0.85,g,Reported axial accelerometer reading between 1.0 and 1.7 s
